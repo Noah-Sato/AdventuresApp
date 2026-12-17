@@ -20,7 +20,7 @@ export default function RootLayout() {
     <GestureHandlerRootView style={{ flex: 1 }}>
       <AuthProvider>
         <ChatProvider>
-            <Stack>
+            <Stack screenOptions={{ headerShown: false}}>
               <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
               <Stack.Screen name="(auth)" options={{ headerShown: false }} />
               <Stack.Screen name='createEvent' options={{headerShown: false}} />

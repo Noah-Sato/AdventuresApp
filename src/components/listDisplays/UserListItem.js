@@ -35,7 +35,7 @@ export  function ListItem ({user}) {
                 paddingVertical:l.spacing.s,
                 paddingHorizontal:l.spacing.l, 
                 gap:l.spacing.s, 
-                borderBottomWidth:2,
+                borderBottomWidth:0,
                 borderColor:cl.basic.white}}>
                 <UserIcon userImage={user.avatar_url} size={'small'}/>
                 <Text style={[bS.h7,{color:cl.basic.white}]}>{user.full_name}</Text>
